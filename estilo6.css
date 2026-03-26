@@ -1,0 +1,17 @@
+.caja {
+    width: 400px;
+    background-color: #eaf2f8;
+    border: 2px solid #3498db;
+    padding: 20px;
+    margin: 30px
+}
+
+/* Aqui abajo hice algo diferente */
+
+.caja2 {
+    width: 200px;
+    background-color: #88cbfe;
+    border: 6px solid #ab5c31;
+    padding: 20px;
+    margin: 30px
+}

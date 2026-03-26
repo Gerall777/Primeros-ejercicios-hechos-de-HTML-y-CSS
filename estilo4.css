@@ -1,0 +1,13 @@
+body {
+    --color-fondo: #89ceff;
+    --color-texto: #347ca693;
+    --fuente-base: "Arial", sans-serif;
+}
+
+body {
+    font-family: var(--fuente-base);
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    font-size: 18px
+
+}
